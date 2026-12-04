@@ -343,7 +343,7 @@ children:
         sourceAcronym: HRAVS
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000514
         termType: class
-        termLabel: Whole Exome Sequencing
+        termLabel: Whole Exome Sequencing (WES)
     configuration:
       required: true
   - key: analyte_class
@@ -588,6 +588,11 @@ children:
         termIri: https://identifiers.org/RRID:SCR_024996
         termType: class
         termLabel: Huron Digital Pathology
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_025131
+        termType: class
+        termLabel: Lunaphore
       - type: class
         sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_025461
@@ -1064,6 +1069,11 @@ children:
         termLabel: Opera Phenix HCS
       - type: class
         sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_027901
+        termType: class
+        termLabel: COMET
+      - type: class
+        sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_027923
         termType: class
         termLabel: MACSima System
@@ -1082,6 +1092,11 @@ children:
         termIri: https://identifiers.org/RRID:SCR_028906
         termType: class
         termLabel: Olink Signature Q100
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_029159
+        termType: class
+        termLabel: AVITI
       - type: class
         sourceAcronym: HRAVS
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000316
@@ -1204,6 +1219,8 @@ children:
       - label: "20"
       - label: "0,14"
       - label: "1,27"
+      - label: "11,25"
+      - label: "14,14"
       - label: "0,38,76"
       - label: "10,48,78"
       - label: "10,48,86"
@@ -1712,6 +1729,11 @@ children:
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000507
         termType: class
         termLabel: "Takara Bio; SMART-Seq Total RNA Library Prep with ZapR Depletion (with UMIs), 96 rxns; PN 634355"
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000519
+        termType: class
+        termLabel: "Takara Bio; SMARTer Stranded Total RNA-Seq Kit v2 - Pico Input Mammalian, 12 rxns; PN 634411"
     configuration:
       required: true
   - key: sample_indexing_kit
@@ -1846,6 +1868,11 @@ children:
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000512
         termType: class
         termLabel: "Takara Bio; Unique Dual Index Kit (1–24), 24 rxns; PN 634756"
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000516
+        termType: class
+        termLabel: "NanoString Technologies; GeoMx Pro Code Pack: Z, Y; PN 121400207"
     configuration:
       required: true
   - key: sample_indexing_set
@@ -2033,6 +2060,16 @@ children:
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000513
         termType: class
         termLabel: Element Biosciences; AVITI 2x150 Sequencing Kit Cloudbreak FS High Output (334 Cycles); PN 860-00013
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000517
+        termType: class
+        termLabel: Illumina; NovaSeq X Series 10B Reagent v1 Cartridge (300 Cycles); PN 20066614
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000518
+        termType: class
+        termLabel: Illumina; NovaSeq X Series 25B Reagent v1.5 Cartridge (300 Cycles); PN 20066626
     configuration:
       required: true
   - key: sequencing_read_format

@@ -590,6 +590,11 @@ children:
         termLabel: Huron Digital Pathology
       - type: class
         sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_025131
+        termType: class
+        termLabel: Lunaphore
+      - type: class
+        sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_025461
         termType: class
         termLabel: GE Healthcare
@@ -1064,6 +1069,11 @@ children:
         termLabel: Opera Phenix HCS
       - type: class
         sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_027901
+        termType: class
+        termLabel: COMET
+      - type: class
+        sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_027923
         termType: class
         termLabel: MACSima System
@@ -1209,6 +1219,8 @@ children:
       - label: "20"
       - label: "0,14"
       - label: "1,27"
+      - label: "11,25"
+      - label: "14,14"
       - label: "0,38,76"
       - label: "10,48,78"
       - label: "10,48,86"
@@ -1714,6 +1726,11 @@ children:
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000507
         termType: class
         termLabel: "Takara Bio; SMART-Seq Total RNA Library Prep with ZapR Depletion (with UMIs), 96 rxns; PN 634355"
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000519
+        termType: class
+        termLabel: "Takara Bio; SMARTer Stranded Total RNA-Seq Kit v2 - Pico Input Mammalian, 12 rxns; PN 634411"
   - key: sample_indexing_kit
     type: controlled-term-field
     name: sample_indexing_kit

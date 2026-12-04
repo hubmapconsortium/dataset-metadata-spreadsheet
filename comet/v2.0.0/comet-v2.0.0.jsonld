@@ -1360,6 +1360,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "dataset_type",
@@ -1459,6 +1465,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "analyte_class",
@@ -1558,6 +1570,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "acquisition_instrument_vendor",
@@ -1657,6 +1675,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "acquisition_instrument_model",
@@ -1756,6 +1780,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "source_storage_duration_unit",
@@ -1855,6 +1885,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "time_since_acquisition_instrument_calibration_unit",
@@ -2033,6 +2069,12 @@
         "@id": {
           "type": "string",
           "format": "uri"
+        },
+        "skos:notation": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       },
       "schema:name": "preparation_protocol_doi",

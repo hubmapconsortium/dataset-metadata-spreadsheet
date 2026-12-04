@@ -342,7 +342,7 @@ children:
         sourceAcronym: HRAVS
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000514
         termType: class
-        termLabel: Whole Exome Sequencing
+        termLabel: Whole Exome Sequencing (WES)
     configuration:
       required: true
   - key: analyte_class
@@ -587,6 +587,11 @@ children:
         termIri: https://identifiers.org/RRID:SCR_024996
         termType: class
         termLabel: Huron Digital Pathology
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_025131
+        termType: class
+        termLabel: Lunaphore
       - type: class
         sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_025461
@@ -1063,6 +1068,11 @@ children:
         termLabel: Opera Phenix HCS
       - type: class
         sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_027901
+        termType: class
+        termLabel: COMET
+      - type: class
+        sourceAcronym: HRAVS
         termIri: https://identifiers.org/RRID:SCR_027923
         termType: class
         termLabel: MACSima System
@@ -1081,6 +1091,11 @@ children:
         termIri: https://identifiers.org/RRID:SCR_028906
         termType: class
         termLabel: Olink Signature Q100
+      - type: class
+        sourceAcronym: HRAVS
+        termIri: https://identifiers.org/RRID:SCR_029159
+        termType: class
+        termLabel: AVITI
       - type: class
         sourceAcronym: HRAVS
         termIri: https://purl.humanatlas.io/vocab/hravs#HRAVS_0000316
